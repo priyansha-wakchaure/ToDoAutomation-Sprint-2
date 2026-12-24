@@ -28,13 +28,28 @@ The application allows users to add, edit, complete and delete daily tasks.
 
 ```text
 ToDoAutomationProject/
-├── src/test/java/com/todo/tests/
-│   ├── BaseTest.java
-│   └── ToDoTest.java
-├── src/test/resources/
-│   └── testng.xml
+│
+├── src/
+│   └── test/
+│       ├── java/
+│       │   └── com/todo/tests/
+│       │       ├── BaseTest.java
+│       │       └── ToDoTest.java
+│       │
+│       └── resources/
+│           └── testng.xml
+│
+├── Test_Documentation/
+│   ├── ToDo_Application_SRS_Final.pdf
+│   ├── ToDo_Test_Scenarios_Corrected.xlsx
+│   ├── ToDo_Test_Cases_Corrected.xlsx
+│   ├── ToDo_Automation_Task_Identification_Corrected.xlsx
+│   └── Bug_Report.xlsx
+│
 ├── TODO.html
-└── pom.xml
+├── pom.xml
+├── README.md
+└── .gitignore
 ```
 
 ## Test Execution Results
